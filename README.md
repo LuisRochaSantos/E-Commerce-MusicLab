@@ -1,2 +1,3 @@
-# E-Commerce
-Projeto de E-Commerce digital
+# MusicLab
+
+Loja de Musica
