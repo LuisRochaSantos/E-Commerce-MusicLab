@@ -1,0 +1,8 @@
+package com.example.Electra.E_Commerce.repository;
+
+import com.example.Electra.E_Commerce.model.Category;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface CategoryRepository extends JpaRepository<Category, Long> {
+    
+}
