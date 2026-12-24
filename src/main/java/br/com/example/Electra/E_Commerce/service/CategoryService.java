@@ -1,9 +1,9 @@
-package com.example.Electra.E_Commerce.service;
+package br.com.example.Electra.E_Commerce.service;
 
-import com.example.Electra.E_Commerce.dto.CategoryRequest;
-import com.example.Electra.E_Commerce.dto.CategoryResponse;
-import com.example.Electra.E_Commerce.model.Category;
-import com.example.Electra.E_Commerce.repository.CategoryRepository;
+import br.com.example.Electra.E_Commerce.dto.CategoryRequest;
+import br.com.example.Electra.E_Commerce.dto.CategoryResponse;
+import br.com.example.Electra.E_Commerce.model.Category;
+import br.com.example.Electra.E_Commerce.repository.CategoryRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

@@ -1,4 +1,4 @@
-package com.example.Electra.E_Commerce.model;
+package br.com.example.Electra.E_Commerce.model;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

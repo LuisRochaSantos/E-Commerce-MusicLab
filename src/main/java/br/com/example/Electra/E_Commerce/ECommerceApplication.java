@@ -1,4 +1,4 @@
-package com.example.Electra.E_Commerce;
+package br.com.example.Electra.E_Commerce;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

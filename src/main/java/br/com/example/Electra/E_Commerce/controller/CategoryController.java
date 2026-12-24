@@ -1,8 +1,8 @@
-package com.example.Electra.E_Commerce.controller;
+package br.com.example.Electra.E_Commerce.controller;
 
-import com.example.Electra.E_Commerce.dto.CategoryRequest;
-import com.example.Electra.E_Commerce.dto.CategoryResponse;
-import com.example.Electra.E_Commerce.service.CategoryService;
+import br.com.example.Electra.E_Commerce.dto.CategoryRequest;
+import br.com.example.Electra.E_Commerce.dto.CategoryResponse;
+import br.com.example.Electra.E_Commerce.service.CategoryService;
 import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.*;
 

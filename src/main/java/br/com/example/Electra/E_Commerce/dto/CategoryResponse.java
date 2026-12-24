@@ -1,6 +1,6 @@
-package com.example.Electra.E_Commerce.dto;
+package br.com.example.Electra.E_Commerce.dto;
 
-import com.example.Electra.E_Commerce.model.Category;
+import br.com.example.Electra.E_Commerce.model.Category;
 
 public record CategoryResponse(Long id, String name, String description) {
     public static CategoryResponse fromEntity(Category category){

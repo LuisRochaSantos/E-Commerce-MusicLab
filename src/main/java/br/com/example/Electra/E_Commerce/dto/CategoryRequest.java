@@ -1,4 +1,4 @@
-package com.example.Electra.E_Commerce.dto;
+package br.com.example.Electra.E_Commerce.dto;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 

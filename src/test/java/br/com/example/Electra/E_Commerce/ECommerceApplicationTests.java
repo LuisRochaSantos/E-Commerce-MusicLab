@@ -1,4 +1,4 @@
-package com.example.Electra.E_Commerce;
+package br.com.example.Electra.E_Commerce;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
